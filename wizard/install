@@ -1,0 +1,67 @@
+[
+    {
+        "stepTitle": "基础配置",
+        "items": [
+            {
+                "type": "tips",
+                "helpText": "TaleBook 是基于 Calibre 的个人电子书管理系统，支持在线阅读、OPDS、多用户等功能。"
+            },
+            {
+                "type": "text",
+                "field": "wizard_port",
+                "label": "HTTP 端口",
+                "initValue": "8080",
+                "rules": [
+                    {
+                        "required": true,
+                        "message": "请输入端口号"
+                    },
+                    {
+                        "pattern": "^[0-9]+$",
+                        "message": "端口号必须是数字"
+                    }
+                ]
+            },
+            {
+                "type": "text",
+                "field": "wizard_puid",
+                "label": "用户 ID (PUID)",
+                "initValue": "1000",
+                "rules": [
+                    {
+                        "required": true,
+                        "message": "请输入 PUID"
+                    }
+                ]
+            },
+            {
+                "type": "text",
+                "field": "wizard_pgid",
+                "label": "用户组 ID (PGID)",
+                "initValue": "1000",
+                "rules": [
+                    {
+                        "required": true,
+                        "message": "请输入 PGID"
+                    }
+                ]
+            },
+            {
+                "type": "select",
+                "field": "wizard_tz",
+                "label": "时区",
+                "initValue": "Asia/Shanghai",
+                "options": [
+                    { "label": "Asia/Shanghai", "value": "Asia/Shanghai" },
+                    { "label": "Asia/Tokyo", "value": "Asia/Tokyo" },
+                    { "label": "Asia/Seoul", "value": "Asia/Seoul" },
+                    { "label": "Asia/Singapore", "value": "Asia/Singapore" },
+                    { "label": "America/New_York", "value": "America/New_York" },
+                    { "label": "America/Los_Angeles", "value": "America/Los_Angeles" },
+                    { "label": "Europe/London", "value": "Europe/London" },
+                    { "label": "Europe/Berlin", "value": "Europe/Berlin" }
+                ]
+            }
+        ]
+    }
+]

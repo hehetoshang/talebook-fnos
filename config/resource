@@ -1,0 +1,38 @@
+{
+    "docker-project":
+    {
+        "projects":
+        [
+            {
+                "name": "talebook",
+                "path": "docker"
+            }
+        ]
+    },
+    "data-share":
+    {
+        "shares":
+        [
+            {
+                "name": "talebook",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-talebook"
+                    ]
+                }
+            },
+            {
+                "name": "talebook/data",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-talebook"
+                    ]
+                }
+            }
+        ]
+    }
+}

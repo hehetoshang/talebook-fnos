@@ -1,0 +1,16 @@
+appname               = talebook
+version               = 26.06.29
+display_name          = TaleBook
+desc                  = <p>基于 Calibre 的个人电子书管理系统，支持在线阅读、OPDS、多用户访问、元数据管理和书籍导入。本项目基于 Nuxt 4 + Vue 3 + Vuetify 构建，内置 candle-reader 阅读器，支持多语言和白天/夜间主题切换。</p><p>主要特性：</p><ul><li>在线阅读：内置 candle-reader，支持 EPUB 及自动格式转换</li><li>网络书库：支持 Legado 风格书源，在线搜索、阅读网络小说</li><li>多用户管理：支持社交登录，完善的权限控制，bcrypt 密码加密</li><li>元数据管理：多信息源（豆瓣、百度百科、番茄小说等）并行搜索</li><li>邮件推送：支持 Kindle 等多设备推送</li><li>OPDS：支持从外部 OPDS 书库浏览并导入书籍</li></ul><p>GitHub: <a href="https://github.com/talebook/talebook">https://github.com/talebook/talebook</a></p>
+arch                  = x86_64
+platform              = all
+source                = thirdparty
+maintainer            = cxfksword
+maintainer_url        = https://github.com/talebook/talebook
+distributor           = TaleBook Community
+distributor_url       = https://github.com/talebook/talebook
+os_min_version        = 0.9.0
+desktop_uidir         = ui
+desktop_applaunchname = talebook.Application
+service_port          = 8080
+checkport             = true

@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  talebook:
+    image: talebook/talebook:v26.06.29
+    container_name: ${TRIM_APPNAME}
+    restart: always
+    ports:
+      - "${wizard_port}:80"
+    volumes:
+      - "${TRIM_APPDEST_VOL}/@appcenter/${TRIM_APPNAME}/shares/talebook/data:/data"
+    environment:
+      - PUID=${wizard_puid}
+      - PGID=${wizard_pgid}
+      - TZ=${wizard_tz}
+    labels:
+      createdBy: "Apps"
